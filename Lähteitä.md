@@ -1,10 +1,15 @@
 
 
 
-Trustlines.network FAQ
+# Trustlines.network FAQ
 
 http://trustlines.network/faq.html
 
+# Paikallisvaluuttoja
+
+https://ithacash.com/
+
+# Teoriaa
 
 Polanyi: Great Transformation
 
