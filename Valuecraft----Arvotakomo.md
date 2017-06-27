@@ -4,9 +4,9 @@
 
 ## <a name="matskut">Valuecraft-materiaaleja</a>
 
-* Nettisivut [Valeucraft.coop](https://valuecraft.coop)
+### Nettisivut [Valeucraft.coop](https://valuecraft.coop)
 
-* Slidet 
+### Slidet 
 
 * [Democracyhack](https://docs.google.com/presentation/d/1k6HyukmwV8i0YjI21yPYOqqiO26rE791t-rWBDdBckk/edit#slide=id.p)
 
