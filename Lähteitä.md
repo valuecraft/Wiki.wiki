@@ -1,20 +1,28 @@
 
+# Sisältö
+
+* <a href="#trust">Trustlines</a>
+* <a href="#paikallis">Paikallisvaluuttoja</a>
+* <a href="#alott">Alotteita</a>
+* <a href="#teoria">Teoriaa</a>
 
 
-# Trustlines.network FAQ
+# <a name="trust">Trustlines.network FAQ</a>
 
 http://trustlines.network/faq.html
 
-# Paikallisvaluuttoja
+# <a name="paikallis">Paikallisvaluuttoja</a>
 
 https://ithacash.com/
 
-# Alotteita
+# <a name="alott">Alotteita</a>
 
 * Islanti
+
 ** [Raportti, Frosti Sigurjonsson, Member of the Parliament of Iceland and Chairman of the Committee for Economic Affairs and Trade](https://bsd.wpengine.com/wp-content/uploads/2015/04/monetary-reform-Iceland.pdf) 
+
 ** [Juttu raportista](http://positivemoney.org/2015/04/iceland-fundamental-reform-monetary-system-must-considered/)
 
-# Teoriaa
+# <a name="teoria">Teoriaa</a>
 
 [Polanyi: Great Transformation](https://blog.p2pfoundation.net/karl-polanyis-the-great-transformation-in-five-minutes/2017/06/18)
