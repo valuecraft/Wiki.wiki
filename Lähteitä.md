@@ -17,11 +17,11 @@ https://ithacash.com/
 
 # <a name="alott">Alotteita</a>
 
-* Islanti
+## Islanti
 
-** [Raportti, Frosti Sigurjonsson, Member of the Parliament of Iceland and Chairman of the Committee for Economic Affairs and Trade](https://bsd.wpengine.com/wp-content/uploads/2015/04/monetary-reform-Iceland.pdf) 
+* [Raportti, Frosti Sigurjonsson, Member of the Parliament of Iceland and Chairman of the Committee for Economic Affairs and Trade](https://bsd.wpengine.com/wp-content/uploads/2015/04/monetary-reform-Iceland.pdf) 
 
-** [Juttu raportista](http://positivemoney.org/2015/04/iceland-fundamental-reform-monetary-system-must-considered/)
+* [Juttu raportista](http://positivemoney.org/2015/04/iceland-fundamental-reform-monetary-system-must-considered/)
 
 # <a name="teoria">Teoriaa</a>
 
