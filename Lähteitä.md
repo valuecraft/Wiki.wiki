@@ -13,7 +13,10 @@ http://trustlines.network/faq.html
 
 # <a name="paikallis">Paikallisvaluuttoja</a>
 
-https://ithacash.com/
+* https://ithacash.com/
+* https://www.sardex.net/
+* https://sonantes.fr/
+* https://bristolpound.org/
 
 # <a name="alott">Alotteita</a>
 
