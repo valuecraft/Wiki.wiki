@@ -1,0 +1,2 @@
+# Seminaarin ohjelma
+_alustava ohjelmasuunnitelma_
