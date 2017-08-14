@@ -48,3 +48,9 @@
 * Tapani Mäkelä
 * Tarja Tapio
 * Timo Puiro
+
+# Aalto ja Helsingin ylipisto
+
+* Tatu Koljonen
+* Raimo Kantola
+* Valtteri Niemi
