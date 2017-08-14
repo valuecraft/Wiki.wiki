@@ -1,1 +1,0 @@
-* Hallinnollisia asioita
