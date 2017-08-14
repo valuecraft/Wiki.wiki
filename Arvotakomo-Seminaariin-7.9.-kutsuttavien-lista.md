@@ -15,6 +15,11 @@
 * Jari Takala
 * Henrik Suikkanen
 
+# Stadin aikapankki
+
+* Ruby van der Wekken
+* Tuuli Hirvilammi
+
 # Helsingin kaupunki
 
 * Maria Ohisalo?
