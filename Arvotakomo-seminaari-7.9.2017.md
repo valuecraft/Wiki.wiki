@@ -11,4 +11,12 @@ Seminaari 7.9. alustava puhujalista:
 Iltapäivällä työpaja: arvotakomo-kokeilun muotoilua
 Muutama ryhmä?
 
+* Mikä on kokeilun tavoite? 
+* Kokemuksia maailmalta
+* Millaisessa yhteisössä lähdetään kokeilemaan?
+* Minkä tarpeen täyttämiseen kokeilussa keskitytään?
+
+
+
+
 Työpajan tulosten esittely
