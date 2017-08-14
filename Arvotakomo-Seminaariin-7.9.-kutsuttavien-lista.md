@@ -15,10 +15,12 @@
 * Jari Takala
 * Henrik Suikkanen
 
-# Stadin aikapankki
+# Stadin aikapankki, Ehta Raha, Yhteismaa, ...
 
 * Ruby van der Wekken
 * Tuuli Hirvilammi
+* Tanja Korvenmaa
+* Sunna Kovanen
 
 # Helsingin kaupunki
 
