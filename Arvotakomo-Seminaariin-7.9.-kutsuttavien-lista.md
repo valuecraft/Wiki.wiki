@@ -24,16 +24,17 @@
 
 # Helsingin kaupunki
 
-* Jan Vapaavuori tai avustajansa
-* Sanna Vesikansa tai avustajansa
-* Pia Pakarinen tai avustajansa
-* Nazima Razmyar tai avustajansa
-* Anni Sinnemäki tai avustajansa
+* Jan Vapaavuori tai avustajansa Laura Åvall ja Lotta Backlund
+* Sanna Vesikansa tai avustajansa Heikki Sairanen
+* Pia Pakarinen tai avustajansa Pirre Seppänen
+* Nazima Razmyar tai avustajansa Hanna Isbom
+* Anni Sinnemäki tai avustajansa Julianna Kentala
 * Juha Jolkkonen
 * Liisa Pohjalainen
 * Mikko Aho
 * Tommi Laitio
 * Maria Ohisalo?
+* Marko Karvinen (strategiapäällikkö)
 
 # VM ja VNK
 
