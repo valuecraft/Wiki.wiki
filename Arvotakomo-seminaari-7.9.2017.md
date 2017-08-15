@@ -10,17 +10,25 @@ Seminaari 7.9. alustava puhujalista:
 - Helsingin kaupungin näkemys, alustavasti Thomas Wallgren (Thomas on lupautunut, mutta selvittää vielä löytyisikö parempaa)
 
 ## Iltapäivä: työpaja
-Miten arvotakomon kokeilu saadaan käyntiin?
+Työpajan tavoite on valmistella arvotakomon kokeilua. 
+Työpajan osallistujiksi toivotaan ihmisiä eri tahoilta:
+* VM, verottaja
+* Helsingin kaupunki
+* Paikallisvaluutoista ja uudenlaisista talousjutuista kiinnostuneet
+* Arvotakomolaiset
+
+Pohdittavia kysymyksiä:
+* Mitä itse asiassa kokeillaan? Mitä kokeilulla tavoitellaan? Miten kokeilua arvioidaan?
+* Mihin tarpeeseen arvotakomo vastaa ja mihin kokeilussa pitäisi keskittyä?
+* Mikä voisi olla sopiva yhteisö, jossa kokeillaan?
+* Mitä voi oppia maailmalta? 
+
+
 
 Arvotakomo-kokeilun muotoilua:
 1. Verotusratkaisu kokeilua varten
 2. Teknologia
 3. Yhteisön rakentaminen
 4. Helsingin kaupungin näkökulma
-
-* Mikä on kokeilun tavoite? 
-* Kokemuksia maailmalta
-* Millaisessa yhteisössä lähdetään kokeilemaan?
-* Minkä tarpeen täyttämiseen kokeilussa keskitytään?
 
 Työpajan tulosten esittely
