@@ -24,8 +24,16 @@
 
 # Helsingin kaupunki
 
+* Jan Vapaavuori tai avustajansa
+* Sanna Vesikansa tai avustajansa
+* Pia Pakarinen tai avustajansa
+* Nazima Razmyar tai avustajansa
+* Anni Sinnemäki tai avustajansa
+* Juha Jolkkonen
+* Liisa Pohjalainen
+* Mikko Aho
+* Tommi Laitio
 * Maria Ohisalo?
-* 
 
 # VM ja VNK
 
