@@ -4,10 +4,10 @@ _alustava ohjelmasuunnitelma_
 ## Aamupäivä: alustukset
 Seminaari 7.9. alustava puhujalista:
 - Idean esittely, Pekka Nikander, Arvotakomo
-- Kansainvälinen puheenvuoro, Susana Martín Belmonte, Universitat Autònoma de Madrid
-- VNK/VM näkökulma, Elina Pylkkänen, Johanna voinee kysyä
-- Verohallinnon puheenvuoro, kysytään Villeltä
-- Helsingin kaupungin näkemys, Thomas Wallgren ( kysytty mutta ei vastannut )
+- Barcelonan ja muita kokemuksia / laajempi kansainvälinen näkökulma, Susana Martín Belmonte, Universitat Autònoma de Madrid
+- Valtionhallinnon näkökulma, ekonomisti Elina Pylkkänen, VM
+- Verohallinnon puheenvuoro, sopivaa puhujaa kysytty Villeltä
+- Helsingin kaupungin näkemys, alustavasti Thomas Wallgren (Thomas on lupautunut, mutta selvittää vielä löytyisikö parempaa)
 
 ## Iltapäivä: työpaja
 Miten arvotakomon kokeilu saadaan käyntiin?
