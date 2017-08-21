@@ -2,8 +2,8 @@
 
 * Susana Martín Belmonte
 * Pekka Nikander
-* Elina Pylkkänen (vahvistamatta)
-* Thomas Wallgren (vahvistamatta)
+* Elina Pylkkänen
+* Thomas Wallgren
 
 # Arvotakomo
 
