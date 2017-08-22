@@ -21,6 +21,7 @@
 * Tuuli Hirvilammi
 * Tanja Korvenmaa
 * Sunna Kovanen
+* Sysmän paikallisrahakokeilusta joku?
 
 # Helsingin kaupunki
 
