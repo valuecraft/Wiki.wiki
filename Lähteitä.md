@@ -17,6 +17,7 @@ http://trustlines.network/faq.html
 * https://www.sardex.net/
 * https://sonantes.fr/
 * https://bristolpound.org/
+* https://independentmoney.org.uk/
 
 # <a name="alott">Alotteita</a>
 
