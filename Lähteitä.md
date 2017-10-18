@@ -21,6 +21,10 @@ http://trustlines.network/faq.html
 
 # <a name="alott">Alotteita</a>
 
+## UK
+
+* http://positivemoney.org/
+
 ## Islanti
 
 * [Raportti, Frosti Sigurjonsson, Member of the Parliament of Iceland and Chairman of the Committee for Economic Affairs and Trade](https://bsd.wpengine.com/wp-content/uploads/2015/04/monetary-reform-Iceland.pdf) 
