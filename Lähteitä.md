@@ -18,6 +18,7 @@ http://trustlines.network/faq.html
 * https://sonantes.fr/
 * https://bristolpound.org/
 * https://independentmoney.org.uk/
+* https://www.shareable.net/blog/the-english-city-with-its-own-cryptocurrency-a-qa-with-the-hullcoin-team
 
 # <a name="alott">Alotteita</a>
 
