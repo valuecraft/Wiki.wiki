@@ -1,3 +1,8 @@
+# Tallenteet seminaarista
+
+* https://www.youtube.com/watch?v=8xAdWxe0xVQ
+* https://www.youtube.com/watch?v=n0NwG4EU2pI
+
 # Seminaarin ohjelma
 _alustava ohjelmasuunnitelma_
 
