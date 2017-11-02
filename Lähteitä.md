@@ -32,6 +32,7 @@ http://trustlines.network/faq.html
 
 * [Juttu raportista](http://positivemoney.org/2015/04/iceland-fundamental-reform-monetary-system-must-considered/)
 
-# <a name="teoria">Teoriaa</a>
+# <a name="teoria">Teoriaa ja kirjallisuutta</a>
 
 [Polanyi: Great Transformation](https://blog.p2pfoundation.net/karl-polanyis-the-great-transformation-in-five-minutes/2017/06/18)
+* https://payhip.com/SustainabilitySchoolenglish
