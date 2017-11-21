@@ -19,6 +19,7 @@ http://trustlines.network/faq.html
 * https://bristolpound.org/
 * https://independentmoney.org.uk/
 * https://www.shareable.net/blog/the-english-city-with-its-own-cryptocurrency-a-qa-with-the-hullcoin-team
+* https://blog.p2pfoundation.net/greece-alternative-economies-community-currencies-pt-2-kenyas-sarafu-credit/2017/11/21 
 
 # <a name="alott">Alotteita</a>
 
